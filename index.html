@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>pinkash</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-title" content="pinkash">
+<meta name="theme-color" content="#FFE3EE">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icon.png">
+<script>
+// El ícono guarda la dirección con ?abrir, así desde el inicio entra directo a la app.
+const APP = 'https://claude.ai/artifact/Mt1ZEZ7xUnoujeikAFsCzF';
+if (new URLSearchParams(location.search).has('abrir')) location.replace(APP);
+else history.replaceState(null, '', '?abrir');
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:28px;text-align:center;color:#2A1D26;color-scheme:light;font:17px/1.45 -apple-system,system-ui,sans-serif;background:radial-gradient(420px 340px at 90% 8%,#FFD3E3,transparent),radial-gradient(420px 340px at 0% 60%,#F1E8FD,transparent),#FFFBFC}
+img{width:132px;height:132px;border-radius:24%;box-shadow:0 8px 26px rgba(190,90,135,.22)}
+h1{margin:0;font-size:40px;letter-spacing:-.04em;line-height:1}
+p{margin:0;max-width:300px}
+a{display:block;width:100%;max-width:300px;padding:17px;border-radius:29px;background:#2A1D26;color:#FFFAF3;font-weight:650;text-decoration:none}
+</style></head><body>
+<img src="icon.png" alt="">
+<h1>pinkash</h1>
+<p>Para tenerla en tu inicio, tocá compartir y después <b>Add to Home Screen</b>.</p>
+<a href="https://claude.ai/artifact/Mt1ZEZ7xUnoujeikAFsCzF">abrir pinkash</a>
+</body></html>
